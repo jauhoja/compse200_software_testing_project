@@ -1,8 +1,7 @@
 # Project repository for TUNI course COMP.SE.200 Software testing
 Repository was forked from the course template.
 
-# Utility library for E-commerce application 
-[![Coverage Status](https://coveralls.io/repos/github/jauhoja/compse200_software_testing_project/badge.svg?branch=main)](https://coveralls.io/github/jauhoja/compse200_software_testing_project?branch=main)
+# Utility library for E-commerce application [![Coverage Status](https://coveralls.io/repos/github/jauhoja/compse200_software_testing_project/badge.svg?branch=main)](https://coveralls.io/github/jauhoja/compse200_software_testing_project?branch=main)
 This repository contains a utility library planned for usage with an e-commerce application. Repository contains unit tests for selected number of functions that are planned to being used in the final implementation of the product. 
 
 ## Project setup
