@@ -1,5 +1,11 @@
-# Project setup
+# Project repository for TUNI course COMP.SE.200 Software testing
+Repository was forked from the course template.
 
+# Utility library for E-commerce application 
+[![Coverage Status](https://coveralls.io/repos/github/jauhoja/compse200_software_testing_project/badge.svg?branch=main)](https://coveralls.io/github/jauhoja/compse200_software_testing_project?branch=main)
+This repository contains a utility library planned for usage with an e-commerce application. Repository contains unit tests for selected number of functions that are planned to being used in the final implementation of the product. 
+
+## Project setup
 Install Node (tested to be working with Node v24.22.1)
 
 ```shell
@@ -9,14 +15,14 @@ $ npm install
 $ npm test
 ```
 
-# Setup was done
+## Running the tests
 
-following this tutorial https://jestjs.io/docs/getting-started
-$ npm install --save-dev jest
+```shell
+$ npm test
+# Check package.json for latest list of available scripts
+```
 
-Maybe later we want to add packages jest-chain and jest-extended?
-
---- Below is old README ---
+## Old repository README from the template 
 ```
 # Student template
 
